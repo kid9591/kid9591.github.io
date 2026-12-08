@@ -17,18 +17,21 @@
 <main class="wrap">
 <article class="doc">
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: October 20, 2026</p>
+<p class="date">Last updated: December 8, 2026</p>
 
 <p>This policy explains how <strong>Pour Master</strong> ("the game"), made by HDC Studio ("we", "us"), handles
 information. In short: <strong>your game is saved on your phone and, when you are signed in to Google Play Games, in your
 Google Play Games account so you can continue on another phone; if you open the leaderboard, the number of levels you
-have cleared is shown there too. The only other data that leaves your phone is what the
-coin shop needs: prices and purchase records.</strong> There are no accounts of our own, no analytics and no advertising.</p>
+have cleared is shown there too. The coin shop needs prices and purchase records, and Google Analytics tells us how the
+game is played and which of our own ads bring players; you can turn analytics off in Settings.</strong> There are no accounts
+of our own, and the game shows no ads.</p>
 
 <h2>1. Information stored on your device</h2>
 <p>To keep your game going, the game saves data such as your level progress, coins, boosters, owned and selected
-backgrounds, daily challenge and task progress, settings (sound, vibration, language, colorblind mode) and a list of
-your recent purchases with their order numbers on your device. We cannot see or access it.</p>
+backgrounds, daily challenge and task progress, settings (sound, vibration, language, colorblind mode, reminders, analytics) and a list of
+your recent purchases with their order numbers on your device. If Android's own backup is on, your phone may also keep a copy in
+your Google account. We cannot access this saved data; analytics (section 5) reports some of the same facts, such as your level and
+coins, unless you turn it off.</p>
 
 <h2>2. Cloud save with Google Play Games</h2>
 <p>If your phone is signed in to <strong>Google Play Games</strong>, the game signs in automatically (or when you tap
@@ -36,7 +39,7 @@ your recent purchases with their order numbers on your device. We cannot see or 
 reinstalling the game or moving to a new phone keeps your levels, coins and purchases. The copy contains your level
 progress, coins, win streak, chest progress, boosters, owned and selected backgrounds, daily challenge, gift and task progress, a few one-time
 flags (for example whether you were already asked to rate the game) and the record of purchases already delivered
-(product, date, order number and the purchase-validation transaction ID, so that a purchase is never delivered twice). Sound, vibration, language and colorblind settings stay on each phone.</p>
+(product, date, order number and the purchase-validation transaction ID, so that a purchase is never delivered twice). Sound, vibration, language, colorblind, reminder and analytics settings are not part of this copy.</p>
 <p>The copy is stored by Google in your Google Play Games account (shown there with your current level); we do not
 receive it and cannot see it. Signing in
 also lets Google Play Games know that you play this game, as described in Google's policy. If you are not signed in,
@@ -60,54 +63,92 @@ any purchase that was paid but not yet delivered; when you buy, it contacts them
 <ul>
   <li>a random player ID created by the game (not linked to your name, email or Google account),</li>
   <li>your purchase records: product, price, currency, time, order number and the Google Play purchase token,</li>
-  <li>basic technical data needed to answer the request: app version, operating system version, device language and
+  <li>basic technical data needed to answer the request: app version, device brand and model, operating system version, device language and
   country, and the IP address of the connection.</li>
 </ul>
-<p>We have switched off RevenueCat's collection of advertising and device identifiers. This data is used only to
+<p>We have switched off RevenueCat's collection of advertising and device identifiers. RevenueCat's data is used only to
 validate and deliver purchases, to answer your support requests and for our own sales bookkeeping. It is never sold
-and never used for advertising.</p>
+and never used for advertising. The purchase events sent to Google Analytics are described in section 5.</p>
 
-<h2>5. Permissions</h2>
+<h2>5. Analytics (Google Analytics for Firebase)</h2>
+<p>To understand how the game is played and which of our own ads bring players, the game uses <strong>Google Analytics for
+Firebase</strong>, a service provided by Google. It is on by default, starts when the game opens, and can be turned off in the game (see
+below). Versions of the game released before December 2026 do not contain it. Google receives, for each installation:</p>
+<ul>
+  <li>a random app-instance ID created on your device, and the <strong>Android advertising ID</strong> if your phone provides one,</li>
+  <li>events about how you play: a level was started, cleared, retried or left, or you got stuck in it (with the level
+  number, the time and number of moves it took, your win streak, coins and boosters); boosters, chests, gifts, tasks and backgrounds used, claimed or bought with coins, and that you ran out of coins or boosters; which shop screens you opened; a purchase was started, completed or failed (with the product, the price and currency
+  of a completed purchase and, if it failed, a short reason, never your payment details); whether you allowed reminders, opened
+  the leaderboard, tapped Share, saw or tapped the rating request, or had progress restored from the cloud; and the automatic events Firebase records on its own,
+  such as the first time the game is opened, where the installation came from (for example one of our ads), in-app purchases and the
+  start and length of a session,</li>
+  <li>basic technical data: app version, device model, operating system version, device language, and an approximate
+  location (country or city) derived from the IP address of the connection.</li>
+</ul>
+<p>We use this data to improve the game and, through <strong>Google Ads</strong>, to measure and improve our own advertising of the game on other
+apps and websites, for example to learn how many players an ad brought and how far they played. It does not contain your name or email, and we do
+not sell it. Analytics event data is kept by Google for 2 months and then deleted automatically; the app-instance ID and the
+data linked to it are kept for up to 14 months after you last used the game. Google processes it as described in
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a> and the
+<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+<p><strong>Your choices.</strong> Turn analytics off at any time on the game's Home screen: <em>Settings › Analytics</em> (<em>Cài đặt › Thống kê</em> in
+Vietnamese); the game then stops collecting and sending this data. You can also reset or delete your advertising ID in your phone's
+settings (usually <em>Privacy › Ads</em>). Clearing the game's storage resets the app-instance ID, and also switches analytics back
+on, so turn it off again afterwards if you keep playing.</p>
+
+<h2>6. Sharing a result</h2>
+<p>The <em>Share</em> button on the win screen makes a picture of your solved board and opens your phone's share sheet with it, a short text and a link to the game. They are not
+sent to anyone unless you choose an app there; what happens next is up to that app.</p>
+
+<h2>7. Permissions</h2>
 <ul>
   <li><strong>Vibration</strong> — a short buzz when you clear a level (can be turned off in Settings).</li>
-  <li><strong>Internet and network state</strong> — only to talk to Google Play, Google Play Games and RevenueCat (at
-  start-up, when you buy, when your progress is saved to Google Play Games and when your level is sent to the
+  <li><strong>Internet and network state</strong> — only to talk to Google Play, Google Play Games, RevenueCat and Google Analytics (at
+  start-up, while you play, when you buy, when your progress is saved to Google Play Games and when your level is sent to the
   leaderboard).</li>
+  <li><strong>Notifications</strong> — daily reminders; on Android 13 and later only if you allow them (can be turned off in Settings). They are scheduled on your
+  phone; no server is involved.</li>
+  <li><strong>Advertising ID, ad measurement and install referrer</strong> — used by Google Analytics to measure our own ads (section 5).</li>
+  <li><strong>Keep awake</strong> — lets Google Analytics finish sending data.</li>
   <li><strong>Google Play billing</strong> — to show the Google Play payment sheet.</li>
 </ul>
 
-<h2>6. Third-party services</h2>
+<h2>8. Third-party services</h2>
 <ul>
   <li>Google Play (payments) and Google Play Games (sign-in, cloud save and leaderboard) — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li>Google Analytics for Firebase and Google Ads (usage statistics and measuring our own ads) — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
   <li>RevenueCat (purchase validation) — <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
 </ul>
-<p>The game contains no analytics, advertising or tracking services. Google Play's billing library and the Google Play
+<p>The game shows no ads; the only analytics is the Google service described in section 5. Google Play's billing library and the Google Play
 Games SDK may send Google diagnostic data about the payment and sign-in flows, as described in Google's policy.</p>
 
-<h2>7. Keeping and deleting your data</h2>
-<p>Data on your device stays until you uninstall the game or clear its storage. We hold no copy of it: progress can
-only be restored from the Google Play Games copy (section 2). Purchase records are kept by Google Play and RevenueCat for as long as needed for
+<h2>9. Keeping and deleting your data</h2>
+<p>Data on your device stays until you uninstall the game or clear its storage. Android may also back up the game's data to
+your Google account and restore it when you reinstall; you can turn this off in Android's backup settings. We hold no copy of it: apart from such a
+backup, progress can only be restored from the Google Play Games copy (section 2). Purchase records are kept by Google Play and RevenueCat for as long as needed for
 bookkeeping, refunds and legal obligations. To have the purchase records linked to your player ID deleted, email us
 from <em>Settings › Help</em> in the game (it fills in your player ID) and we will delete them within 30 days. Step-by-step instructions: <a href="delete-data.html">Delete your data</a>.</p>
 
-<h2>8. Children</h2>
-<p>The game is suitable for all ages. We do not knowingly collect personal information from children under 13 and
-the game has no features that ask for it. Signing in to Google Play Games is optional. When signed in and after opening the leaderboard, the player's
-Play Games profile name and highest level can be seen by other players; parents can manage or hide a child's Play Games
+<h2>10. Children</h2>
+<p>The game is intended for players aged <strong>13 and over</strong> (or the minimum age of digital consent in your country, if it is
+higher). We do not knowingly collect personal information from children under 13; if you think a child under 13 has played, email us
+and we will help delete the data. Signing in to Google Play Games is optional. When signed in and after opening the leaderboard, the player's
+Play Games profile name and highest level can be seen by other players; parents can manage or hide a teenager's Play Games
 profile in the Google Play Games and Family Link settings. Purchases are made through Google Play, where parents can require approval
 for every purchase in Google Play's family settings.</p>
 
-<h2>9. Your rights</h2>
+<h2>11. Your rights</h2>
 <p>Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct,
 delete or export personal data about you, and to object to its processing. Contact us with your player ID (shown in
-the mail written by <em>Settings › Help</em>) and we will answer within 30 days. You can also complain to your local
+the mail written by <em>Settings › Help</em>) and we will answer within 30 days. Analytics data is not linked to your player ID, so we may not
+be able to tell which of it is yours. You can also complain to your local
 data protection authority.</p>
 
-<h2>10. Changes to this policy</h2>
-<p>If a future version changes what is processed — for example by adding advertising — we will update this policy
+<h2>12. Changes to this policy</h2>
+<p>If a future version changes what is processed — for example by showing ads — we will update this policy
 <strong>before</strong> that version is released. The date at the top shows the latest version.</p>
 
-<h2>11. Contact</h2>
+<h2>13. Contact</h2>
 <p>HDC Studio — <a href="mailto:dev.hdcstudio@gmail.com">dev.hdcstudio@gmail.com</a></p>
 </article>
 </main>
