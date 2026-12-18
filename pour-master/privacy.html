@@ -17,13 +17,14 @@
 <main class="wrap">
 <article class="doc">
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: December 8, 2026</p>
+<p class="date">Last updated: December 18, 2026</p>
 
 <p>This policy explains how <strong>Pour Master</strong> ("the game"), made by HDC Studio ("we", "us"), handles
 information. In short: <strong>your game is saved on your phone and, when you are signed in to Google Play Games, in your
 Google Play Games account so you can continue on another phone; if you open the leaderboard, the number of levels you
 have cleared is shown there too. The coin shop needs prices and purchase records, and Google Analytics tells us how the
-game is played and which of our own ads bring players; you can turn analytics off in Settings.</strong> There are no accounts
+game is played and which of our own ads bring players, and Firebase Remote Config loads a few game numbers from Google; you can turn analytics off in Settings,
+which also stops that download.</strong> There are no accounts
 of our own, and the game shows no ads.</p>
 
 <h2>1. Information stored on your device</h2>
@@ -92,18 +93,30 @@ data linked to it are kept for up to 14 months after you last used the game. Goo
 <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a> and the
 <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 <p><strong>Your choices.</strong> Turn analytics off at any time on the game's Home screen: <em>Settings › Analytics</em> (<em>Cài đặt › Thống kê</em> in
-Vietnamese); the game then stops collecting and sending this data. You can also reset or delete your advertising ID in your phone's
+Vietnamese); the game then stops collecting and sending this data, and also stops loading the settings described in section 6. You can also reset or delete your advertising ID in your phone's
 settings (usually <em>Privacy › Ads</em>). Clearing the game's storage resets the app-instance ID, and also switches analytics back
 on, so turn it off again afterwards if you keep playing.</p>
 
-<h2>6. Sharing a result</h2>
+<h2>6. Game settings from Firebase Remote Config</h2>
+<p>The game uses <strong>Firebase Remote Config</strong>, a Google service in the same Firebase project as analytics (section 5), to load a few
+numbers that are not fixed inside the game: currently the price of playing a level again and the number of coins rewarded for each level.
+When the game opens and your device is online, it asks Firebase for these numbers (at most about once every 12 hours); new numbers take effect the next time the game starts.
+To answer, Firebase receives a random <strong>Firebase installation ID</strong> created on your device and the <strong>IP address</strong> of the connection, together with
+basic technical data about the app and device that it needs to answer (for example the app version and device language) and the properties Google Analytics holds for this installation,
+such as which of two versions of a game feature your phone uses. We use this to run <strong>A/B tests</strong>: Firebase puts each installation into a group, so that we can try
+different numbers on different groups of players and keep the ones that work better. The game adds no name, email, player ID or game progress to this request.</p>
+<p>This runs only while analytics is on. If you turn analytics off (<em>Settings › Analytics</em>, see section 5), the game does not ask for these numbers
+and, from its next start, uses the values built into the game. Google processes the data as described in the
+<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+
+<h2>7. Sharing a result</h2>
 <p>The <em>Share</em> button on the win screen makes a picture of your solved board and opens your phone's share sheet with it, a short text and a link to the game. They are not
 sent to anyone unless you choose an app there; what happens next is up to that app.</p>
 
-<h2>7. Permissions</h2>
+<h2>8. Permissions</h2>
 <ul>
   <li><strong>Vibration</strong> — a short buzz when you clear a level (can be turned off in Settings).</li>
-  <li><strong>Internet and network state</strong> — only to talk to Google Play, Google Play Games, RevenueCat and Google Analytics (at
+  <li><strong>Internet and network state</strong> — only to talk to Google Play, Google Play Games, RevenueCat, Google Analytics and Firebase Remote Config (at
   start-up, while you play, when you buy, when your progress is saved to Google Play Games and when your level is sent to the
   leaderboard).</li>
   <li><strong>Notifications</strong> — daily reminders; on Android 13 and later only if you allow them (can be turned off in Settings). They are scheduled on your
@@ -113,23 +126,24 @@ sent to anyone unless you choose an app there; what happens next is up to that a
   <li><strong>Google Play billing</strong> — to show the Google Play payment sheet.</li>
 </ul>
 
-<h2>8. Third-party services</h2>
+<h2>9. Third-party services</h2>
 <ul>
   <li>Google Play (payments) and Google Play Games (sign-in, cloud save and leaderboard) — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
   <li>Google Analytics for Firebase and Google Ads (usage statistics and measuring our own ads) — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li>Firebase Remote Config (game settings and A/B tests) — <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
   <li>RevenueCat (purchase validation) — <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
 </ul>
 <p>The game shows no ads; the only analytics is the Google service described in section 5. Google Play's billing library and the Google Play
 Games SDK may send Google diagnostic data about the payment and sign-in flows, as described in Google's policy.</p>
 
-<h2>9. Keeping and deleting your data</h2>
+<h2>10. Keeping and deleting your data</h2>
 <p>Data on your device stays until you uninstall the game or clear its storage. Android may also back up the game's data to
 your Google account and restore it when you reinstall; you can turn this off in Android's backup settings. We hold no copy of it: apart from such a
 backup, progress can only be restored from the Google Play Games copy (section 2). Purchase records are kept by Google Play and RevenueCat for as long as needed for
 bookkeeping, refunds and legal obligations. To have the purchase records linked to your player ID deleted, email us
 from <em>Settings › Help</em> in the game (it fills in your player ID) and we will delete them within 30 days. Step-by-step instructions: <a href="delete-data.html">Delete your data</a>.</p>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>The game is intended for players aged <strong>13 and over</strong> (or the minimum age of digital consent in your country, if it is
 higher). We do not knowingly collect personal information from children under 13; if you think a child under 13 has played, email us
 and we will help delete the data. Signing in to Google Play Games is optional. When signed in and after opening the leaderboard, the player's
@@ -137,18 +151,18 @@ Play Games profile name and highest level can be seen by other players; parents 
 profile in the Google Play Games and Family Link settings. Purchases are made through Google Play, where parents can require approval
 for every purchase in Google Play's family settings.</p>
 
-<h2>11. Your rights</h2>
+<h2>12. Your rights</h2>
 <p>Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct,
 delete or export personal data about you, and to object to its processing. Contact us with your player ID (shown in
-the mail written by <em>Settings › Help</em>) and we will answer within 30 days. Analytics data is not linked to your player ID, so we may not
+the mail written by <em>Settings › Help</em>) and we will answer within 30 days. Analytics and Remote Config data are not linked to your player ID, so we may not
 be able to tell which of it is yours. You can also complain to your local
 data protection authority.</p>
 
-<h2>12. Changes to this policy</h2>
+<h2>13. Changes to this policy</h2>
 <p>If a future version changes what is processed — for example by showing ads — we will update this policy
 <strong>before</strong> that version is released. The date at the top shows the latest version.</p>
 
-<h2>13. Contact</h2>
+<h2>14. Contact</h2>
 <p>HDC Studio — <a href="mailto:dev.hdcstudio@gmail.com">dev.hdcstudio@gmail.com</a></p>
 </article>
 </main>
