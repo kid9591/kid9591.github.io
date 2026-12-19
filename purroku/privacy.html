@@ -17,13 +17,13 @@
 <main class="wrap">
 <article class="doc">
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: November 25, 2026</p>
+<p class="date">Last updated: December 19, 2026</p>
 
 <p>This policy explains how <strong>Purroku: Cat Hunt Puzzle</strong> ("the game"), made by HDC Studio ("we", "us"),
 handles information. In short: <strong>your game is saved on your phone. Once you win a level online, open your profile
 or create a transfer code, a copy of your progress is also kept on our own small server under a random player ID, so you
 can move to another phone, and your leaderboard entry (a name you can choose, an avatar, and your results) is shown to
-other players. Purchases go through Google Play and need prices and purchase records.</strong> There are no accounts with an email or password and no advertising; the game does collect anonymous usage statistics (Firebase, section 5). The game is meant for players aged 13 and over.</p>
+other players. Purchases go through Google Play and need prices and purchase records.</strong> There are no accounts with an email or password and no advertising; the game does collect usage statistics and a tutorial test group (Firebase, section 5). The game is meant for players aged 13 and over.</p>
 
 <h2>1. Information stored on your device</h2>
 <p>To keep your game going, the game saves data such as your level progress, the cats you have found, your points,
@@ -74,12 +74,12 @@ and never used for advertising.</p>
 
 <h2>4. Permissions</h2>
 <ul>
-  <li><strong>Internet and network state</strong> — only to talk to Google Play, RevenueCat, Google Analytics and our server (when the game
+  <li><strong>Internet and network state</strong> — only to talk to Google Play, RevenueCat, Google Analytics, Firebase Remote Config and our server (when the game
   starts, when you buy, when you win a level, open the leaderboard or your profile, or move to another device).</li>
   <li><strong>Google Play billing</strong> — to show the Google Play payment sheet.</li>
 </ul>
 
-<h2>5. Analytics and crash reports (Firebase)</h2>
+<h2>5. Analytics, test groups and crash reports (Firebase)</h2>
 <p>To understand how the game is used and to fix problems, the game uses Firebase Analytics (Google
 Analytics for Firebase), a service provided by Google. It is on by default, starts when the game opens and works in the background; there is
 nothing to sign in to, and you can turn it off in the game (see below). Google Analytics receives, for each installation:</p>
@@ -102,8 +102,15 @@ and we do not combine it with your name, email or payment details. Analytics eve
 automatically. The app-instance ID and the data linked to it are kept for up to 14 months after you last used the game (the period restarts whenever you play again). Google processes it as described in
 <a href="https://policies.google.com/technology/partner-sites">How Google uses data</a> and the
 <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. You can turn analytics off at any time in the game: <em>Settings › Share anonymous analytics</em>
-(<em>Cài đặt › Chia sẻ phân tích ẩn danh</em> in Vietnamese). Once it is off, the game stops collecting and sending this data. Uninstalling the game or
+(<em>Cài đặt › Chia sẻ phân tích ẩn danh</em> in Vietnamese). Once it is off, the game stops collecting and sending this data and does not ask Firebase for a test group (a group already stored on your phone stays and is used only inside the game). Uninstalling the game or
 clearing its storage resets your app-instance ID, and you can email us (see Contact) with any request about this data.</p>
+
+<p><strong>Test groups (Firebase Remote Config).</strong> To compare two versions of the first-time tutorial, the game uses Firebase Remote Config, another Google service
+in the same Firebase project. <strong>Only when a new installation is opened for the first time</strong>, and only if analytics is on, the game asks Firebase which group, A or B, this installation belongs
+to; it waits for the answer for 3 seconds at most while the start screen shows. Once a group is stored on your phone it does not ask again. To answer, Firebase receives a random <strong>Firebase installation ID</strong> created on your
+device and the <strong>IP address</strong> of the connection, together with basic technical data about the app and device that it needs to answer (for example the app version and device language) and the
+identifiers and properties that Google Analytics already holds for this installation (see above). The game adds no name or email to the request. The answer (A, B, or A when none arrived in time) is stored on your phone and never changes. It is
+also added to the analytics data as a property named <em>tutorial_flow</em> (A, B or A_default) and in a few events, so that we can compare how players do in each group. Players who had already finished the tutorial before this feature existed are not asked and are not put in a group.</p>
 
 <p><strong>Crash reports.</strong> The game also uses Firebase Crashlytics, another Google service. If the game crashes
 or hits a serious error, a crash report is sent to Google the next time it runs. It contains the technical details of the
@@ -119,10 +126,10 @@ It contains no name, email or Purroku player ID. We use it only to find and fix 
   Cloudflare processes the IP address of each connection to deliver it and to limit abuse (for example too many new
   players from one address), as described in its policy. Our own database and logs do not contain IP addresses, and we
   have switched off request logging on our server.</li>
-  <li>Google (Firebase Analytics for usage statistics and Firebase Crashlytics for crash reports) — <a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
+  <li>Google (Firebase Analytics for usage statistics, Firebase Remote Config for test groups and Firebase Crashlytics for crash reports) — <a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
   <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
 </ul>
-<p>The game contains no advertising or cross-app tracking services; the only analytics and crash reporting are the Firebase services described in section 5. Google Play's billing library may send Google
+<p>The game contains no advertising or cross-app tracking services; the only analytics, test-group and crash reporting services are the Firebase services described in section 5. Google Play's billing library may send Google
 diagnostic data about the payment flow, as described in Google's policy.</p>
 
 <h2>7. Keeping and deleting your data</h2>
@@ -138,7 +145,7 @@ purchases on request too.</p>
 
 <h2>8. Legal basis, transfers and children</h2>
 <p>We process this data to provide the game and its online features and purchases (performance of the contract) and to
-keep the game safe and fair, and to understand and improve how it is used through analytics (our legitimate interest). Our service providers (Cloudflare, RevenueCat, Google, including Firebase / Google Analytics) may
+keep the game safe and fair, and to understand and improve how it is used through analytics and tutorial test groups (our legitimate interest). Our service providers (Cloudflare, RevenueCat, Google, including Firebase / Google Analytics) may
 process data in countries outside your own, including outside the European Economic Area, under the safeguards
 described in their policies.</p>
 <p>The game is designed for players aged <strong>13 and over</strong> (or the minimum age of digital consent in your
